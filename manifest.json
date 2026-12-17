@@ -1,0 +1,10 @@
+{
+  "id": "dm-focus",
+  "name": "DM Focus",
+  "version": "0.3.0",
+  "minAppVersion": "1.10.0",
+  "description": "A game master's sidebar: context cards built from your notes, statblocks, session audio, quick capture and spotlight tracking, with a switch that hides secrets for screen sharing.",
+  "author": "mjiles",
+  "authorUrl": "https://github.com/mjiles",
+  "isDesktopOnly": false
+}

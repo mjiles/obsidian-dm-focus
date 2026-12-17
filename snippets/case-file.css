@@ -1,0 +1,53 @@
+/* Case file (light) and Low light (dark) for the whole vault.
+   Put this file in <vault>/.obsidian/snippets/ and turn it on under Settings > Appearance > CSS snippets. */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@500&family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@500&display=swap");
+
+body.theme-light {
+  --background-primary: #FFFFFF;
+  --background-secondary: #FAFAF8;
+  --background-modifier-border: #DADAD6;
+  --text-normal: #16161A;
+  --text-muted: #5E5E66;
+  --text-accent: #B3122A;
+  --text-accent-hover: #16161A;
+  --interactive-accent: #B3122A;
+  --font-text-theme: "IBM Plex Sans", sans-serif;
+  --font-interface-theme: "IBM Plex Sans", sans-serif;
+  --font-monospace-theme: "IBM Plex Mono", monospace;
+  --dmf-head: "IBM Plex Sans Condensed", "Arial Narrow", sans-serif;
+  --dmf-secret-bg: #F7E9EB;
+  --dmf-secret-ink: #7A0C1D;
+}
+body.theme-dark {
+  --background-primary: #161514;
+  --background-secondary: #201F1D;
+  --background-modifier-border: #38352F;
+  --text-normal: #ECE6DC;
+  --text-muted: #A59F95;
+  --text-accent: #F08A6B;
+  --text-accent-hover: #ECE6DC;
+  --interactive-accent: #E0613F;
+  --font-text-theme: "Barlow", sans-serif;
+  --font-interface-theme: "Barlow", sans-serif;
+  --font-monospace-theme: "JetBrains Mono", monospace;
+  --dmf-head: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+  --dmf-secret-bg: #2E2220;
+  --dmf-secret-ink: #F3B4A2;
+}
+
+/* Condensed headings save room. */
+.markdown-rendered h1, .markdown-rendered h2, .markdown-rendered h3,
+.cm-header-1, .cm-header-2, .cm-header-3, .inline-title {
+  font-family: var(--dmf-head);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+/* Your #dm-only tag shows on the secret band, so a shared screen gives it away at a glance. */
+.markdown-rendered a.tag[href="#dm-only"], .cm-hashtag.cm-tag-dm-only {
+  background: var(--dmf-secret-bg);
+  color: var(--dmf-secret-ink);
+  border-radius: 3px;
+  padding: 0 6px;
+  font-weight: 600;
+}

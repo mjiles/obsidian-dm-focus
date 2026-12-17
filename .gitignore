@@ -1,0 +1,7 @@
+node_modules/
+test/.lib.mjs
+main.js
+dev/harness/out.js
+dev/harness/index.html
+*.log
+.DS_Store
